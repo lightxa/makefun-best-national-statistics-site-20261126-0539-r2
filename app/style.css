@@ -1,0 +1,191 @@
+/* Angka Indonesia — editorial yearbook look: deep navy ink, terracotta
+   accent, warm paper background, serif display headings, system fonts. */
+:root {
+  --ink: #12263f;
+  --accent: #c2410c;
+  --accent-soft: #e07840;
+  --teal: #17635c;
+  --paper: #faf7f1;
+  --card: #ffffff;
+  --sand: #e7ddcb;
+  --muted: #5d6b78;
+  --line: #e3dccb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+  margin: 0.4em 0 0.5em;
+}
+h1 { font-size: 2.1rem; }
+h2 { font-size: 1.45rem; margin-top: 1.6em; border-bottom: 3px solid var(--accent); padding-bottom: 0.25em; display: inline-block; }
+h3 { font-size: 1.15rem; }
+a { color: var(--accent); }
+a:hover { color: var(--ink); }
+
+.topbar {
+  background: var(--ink);
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.4rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.brand { color: #fff; text-decoration: none; display: flex; align-items: baseline; gap: 0.5rem; }
+.brand-mark { color: var(--accent-soft); font-size: 1.3rem; }
+.brand-name { font-family: Georgia, serif; font-size: 1.35rem; font-weight: 700; }
+.brand-sub { font-size: 0.8rem; opacity: 0.8; }
+.mainnav { display: flex; flex-wrap: wrap; gap: 0.15rem; }
+.mainnav a {
+  color: #dbe4ee;
+  text-decoration: none;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.92rem;
+}
+.mainnav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
+.mainnav a[aria-current="page"] { background: var(--accent); color: #fff; }
+
+main { max-width: 1080px; margin: 0 auto; padding: 1.2rem 1.2rem 2rem; }
+.hero {
+  background: var(--ink);
+  color: #fff;
+  border-radius: 14px;
+  padding: 1.8rem 1.8rem 1.5rem;
+  margin-bottom: 1.2rem;
+}
+.hero h1 { color: #fff; font-size: 2.4rem; margin: 0.2em 0 0.4em; }
+.eyebrow { color: var(--accent-soft); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; margin: 0; font-weight: 700; }
+.lede { font-size: 1.1rem; max-width: 62ch; opacity: 0.94; }
+.scope { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.scope span {
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.85rem;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+.kpi {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 0.8rem 0.9rem;
+}
+.kpi .label { font-size: 0.85rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.kpi .value { font-family: Georgia, serif; font-size: 1.7rem; font-weight: 700; line-height: 1.15; margin: 0.15rem 0; }
+.kpi .note { font-size: 0.85rem; color: var(--muted); }
+
+.grid2, .grid3 {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.grid2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.grid3 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+}
+.card h3 { margin-top: 0; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--accent); }
+.chart { width: 100%; height: auto; display: block; }
+.bar-label { fill: var(--ink); font-weight: 600; }
+.src { font-size: 0.82rem; color: var(--muted); margin: 0.6rem 0 0; }
+.callout {
+  background: #fdf0e7;
+  border-left: 5px solid var(--accent);
+  border-radius: 8px;
+  padding: 0.9rem 1.1rem;
+  margin: 1.2rem 0;
+}
+.breadcrumbs { font-size: 0.9rem; color: var(--muted); margin: 0.2rem 0 0.6rem; }
+.breadcrumbs a { color: var(--accent); }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.4rem;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  margin: 1rem 0;
+}
+.controls label { font-weight: 600; font-size: 0.95rem; }
+.controls input, .controls select {
+  font: inherit;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--sand);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  margin-left: 0.3rem;
+}
+.yearbtns { display: inline-flex; flex-wrap: wrap; gap: 0.4rem; }
+.yearbtns button {
+  font: inherit;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--sand);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+.yearbtns button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.yearbtns button:hover { border-color: var(--accent); }
+
+table.data { width: 100%; border-collapse: collapse; background: var(--card); font-size: 0.95rem; margin: 0.8rem 0; }
+table.data th, table.data td { border-bottom: 1px solid var(--line); padding: 0.55rem 0.6rem; text-align: left; }
+table.data th { background: var(--ink); color: #fff; font-weight: 600; }
+table.data tr:hover td { background: #fdf6ee; }
+table.data .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.donut-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.2rem; }
+.donut-wrap .donut { width: 260px; max-width: 60%; }
+.legend { list-style: none; margin: 0; padding: 0; font-size: 0.92rem; }
+.legend li { margin: 0.25rem 0; }
+.legend .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 0.45rem; }
+
+.sitefoot {
+  border-top: 1px solid var(--line);
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  h1 { font-size: 1.7rem; }
+  .hero { padding: 1.2rem; }
+  .hero h1 { font-size: 1.8rem; }
+  main { padding: 0.8rem 0.8rem 1.5rem; }
+  .kpis { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+  .kpi .value { font-size: 1.4rem; }
+  .mainnav a { padding: 0.3rem 0.45rem; font-size: 0.88rem; }
+  table.data { font-size: 0.85rem; display: block; overflow-x: auto; }
+  .donut-wrap .donut { max-width: 100%; }
+}
